@@ -1,0 +1,38 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+# Environment and secrets
+.env
+.env.*
+*.env
+# Local backend environment typo/variant present in this project
+Backend/..env
+# Generated reports and local exports
+*.xlsx
+*.xls
+*.csv
+*.pdf
+student_report.*
+# Logs
+*.log
+logs/
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Build/package output
+build/
+dist/
+*.egg-info/
