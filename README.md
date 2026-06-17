@@ -38,13 +38,6 @@ This system provides a centralized platform where all placement-related operatio
 - Uvicorn
 - REST API
 
-
-## Database
-
-- Supabase
-- PostgreSQL
-
-
 ## Authentication
 
 - JWT Authentication
