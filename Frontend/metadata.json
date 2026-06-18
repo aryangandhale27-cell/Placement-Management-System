@@ -1,0 +1,6 @@
+{
+  "name": "Student Placement Management System",
+  "description": "A comprehensive placement portal for students, trainers, recruiters, and administrators to track dashboards, interviews, training progress, and analytical reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
